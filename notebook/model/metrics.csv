@@ -1,0 +1,3 @@
+Model,F1_Score,AUC
+Logistic Regression,0.9877750611246944,0.9998885926869057
+XGBoost,1.0,1.0
